@@ -1,0 +1,23 @@
+$purple: #b73abb;
+$primary: #000000;
+$text-white: #ffffff;
+
+
+.custom-navbar {
+  background: linear-gradient(90deg, $primary, $purple, $primary) !important;
+  .nav-link {
+    font-weight: 500;
+    font-size: 18px;
+    
+  }
+}
+.custom-footer {
+  background: linear-gradient(90deg, $primary, $purple, $primary) !important;
+  color: $text-white; 
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease-in-out;
+}
+
+
