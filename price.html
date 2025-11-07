@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Price List</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    .bg-image-custom {
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center center;
+      min-height: 100vh;
+    }
+
+    body {
+      font-family: "Open Sans", sans-serif;
+    }
+    .logo-img {
+      max-width: 150px;
+      height: auto;
+      filter: invert(100%);
+    }
+
+    h1 {
+      font-family: "Playfair Display", serif;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-family: "Open Sans", sans-serif;
+    }
+
+    .text-warning {
+      color: #ffd700 !important;
+    }
+    .text-success {
+      color: #008000 !important;
+    }
+    .text-purple {
+      color: #800080 !important;
+    }
+    .text-danger {
+      color: #ff0000 !important;
+    }
+
+    .service-category ul {
+      padding: 0;
+      margin: 0;
+    }
+
+    .service-category li {
+      padding: 8px 0;
+      border-bottom: 1px dotted rgba(255, 255, 255, 0.1);
+    }
+
+    .service-category li span:first-child {
+      font-weight: 600;
+    }
+
+    .service-category li ul {
+      margin-top: 5px;
+      margin-left: 15px;
+    }
+    .service-category li ul li {
+      border-bottom: none;
+      padding: 3px 0;
+      font-size: 0.9em;
+    }
+    .contact-number {
+      letter-spacing: 1px;
+    }
+  </style>
+  <body class="bg-image-custom">
+    <div class="container py-4 my-5">
+      <header class="mb-5">
+        <div class="salon-logo d-flex mb-3">
+          <img src="../logo.webp" alt="Salon Logo" class="me-3 logo-img" />
+        </div>
+        <h1 class="display-3 text-purple text-uppercase">PRICE LIST</h1>
+        <p class="subtitle text-success fst-italic fs-5">Our Beauty services</p>
+      </header>
+
+      <main>
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <section class="service-category">
+              <h2 class="text-purple pb-2 mb-3 border-bottom border-secondary">
+                Threading
+              </h2>
+              <ul class="list-unstyled">
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Eyebrows</span><span>200/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Upper Lip</span><span>150/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Full Face Threading</span><span>800/-</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <div class="col-md-6 mb-4">
+            <section class="service-category">
+              <h2 class="text-purple pb-2 mb-3 border-bottom border-secondary">
+                Manicure & Pedicure
+              </h2>
+              <ul class="list-unstyled">
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Manicure</span><span>1500/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Pedicure</span><span>2000/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Pedicure With Nail Color</span><span>2500/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Temporary Tip Nails</span><span>1000/-</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12 mb-4">
+            <section class="service-category">
+              <h2 class="text-purple pb-2 mb-3 border-bottom border-secondary">
+                Facial Treatments
+              </h2>
+              <ul class="list-unstyled">
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Clean Up</span><span>1200/-(Upwards)</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Normal Facial</span><span>2000/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Hydra Oxygen Boost Facial Treatment</span
+                  ><span>7500/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Face & Shoulder Massage (20min)</span
+                  ><span>1200/-</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-md-6 mb-4">
+            <section class="service-category">
+              <h2 class="text-purple pb-2 mb-3 border-bottom border-secondary">
+                Hair Cuts
+              </h2>
+              <ul class="list-unstyled">
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Trimming</span><span>500/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Long Layer</span><span>1200/-(Upwards)</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+          <div class="col-md-6 mb-4">
+            <section class="service-category">
+              <h2 class="text-purple pb-2 mb-3 border-bottom border-secondary">
+                Dressing
+              </h2>
+              <ul class="list-unstyled">
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Full Dressing (Makeup + Hairstyle + Saree)</span
+                  ><span>2500/-</span>
+                </li>
+                <li class="d-flex justify-content-between mb-2">
+                  <span>Hairstyle</span><span>800/-(Upwards)</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </main>
+
+      <footer class="text-center mt-5 pt-3 border-top border-secondary">
+        <p class="book-now text-danger fs-3 fw-bold mb-1">Book Now</p>
+        <p class="contact-number text-success fs-2 fw-bold">0754346546</p>
+      </footer>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

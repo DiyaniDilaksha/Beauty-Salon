@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/Beauty-Salon/static/css/main.c75557f8.css",
+    "main.js": "/Beauty-Salon/static/js/main.119892d1.js",
+    "static/media/slideImg5.webp": "/Beauty-Salon/static/media/slideImg5.d7e717becd92b1ac9595.webp",
+    "static/media/slideImg1.webp": "/Beauty-Salon/static/media/slideImg1.4a24ef9e6410b9e2f2dd.webp",
+    "static/media/nailCare.webp": "/Beauty-Salon/static/media/nailCare.bd78c9e29b29bfc90704.webp",
+    "static/media/aboutImg.webp": "/Beauty-Salon/static/media/aboutImg.de4aa48bbc809e7fec09.webp",
+    "static/media/fa-solid-900.woff2": "/Beauty-Salon/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
+    "static/media/slideImg2.webp": "/Beauty-Salon/static/media/slideImg2.2f5fcd70c59e21a81fdc.webp",
+    "static/media/fa-brands-400.woff2": "/Beauty-Salon/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
+    "static/media/heroImg.webp": "/Beauty-Salon/static/media/heroImg.a484fa46ee5a517281f7.webp",
+    "static/media/slideImg3.webp": "/Beauty-Salon/static/media/slideImg3.bbc9383ea8f5ab91ff70.webp",
+    "static/media/hairStyling.webp": "/Beauty-Salon/static/media/hairStyling.133ca67bc12e2cc16114.webp",
+    "static/media/makeup.webp": "/Beauty-Salon/static/media/makeup.f4c676a7318c4f8e88ef.webp",
+    "static/media/slideImg4.webp": "/Beauty-Salon/static/media/slideImg4.d7dbae0efb2c835edca6.webp",
+    "static/media/logo.webp": "/Beauty-Salon/static/media/logo.85e523e79a7129c58cec.webp",
+    "static/media/fa-regular-400.woff2": "/Beauty-Salon/static/media/fa-regular-400.6f05ca9ab7b5345dbc07.woff2",
+    "static/media/facials.webp": "/Beauty-Salon/static/media/facials.e1f363ac4331321596b8.webp",
+    "static/media/fa-v4compatibility.woff2": "/Beauty-Salon/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
+    "index.html": "/Beauty-Salon/index.html",
+    "main.c75557f8.css.map": "/Beauty-Salon/static/css/main.c75557f8.css.map",
+    "main.119892d1.js.map": "/Beauty-Salon/static/js/main.119892d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c75557f8.css",
+    "static/js/main.119892d1.js"
+  ]
+}
